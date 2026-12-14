@@ -15,7 +15,7 @@ end
 # Needed for the CLI & library
 group :runtime, :all do
   gem 'ctf-party', '~> 5.0' # string conversion
-  gem 'twitter_cldr', '~> 6.13' # ICU / CLDR
+  gem 'twitter_cldr', '~> 6.15' # ICU / CLDR
   gem 'unicode-confusable', '~> 1.14' # confusable chars
 end
 
