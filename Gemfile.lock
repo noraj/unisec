@@ -88,7 +88,7 @@ GEM
       prism (>= 1.7)
       racc
     ruby-progressbar (1.13.0)
-    twitter_cldr (6.15.0)
+    twitter_cldr (6.15.2)
       base64
       bigdecimal
       camertron-eprun
